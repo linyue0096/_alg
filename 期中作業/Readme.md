@@ -10,4 +10,4 @@
 | 6 | Lambda Calculus | 是 | | | [Ch6](https://github.com/linyue0096/_alg/tree/3846b35caeaab2948c68be1647c1b08468d7eb6e/Ch6)|
 | 7 | 動態規劃與文字算法 | 是 | | | [Ch7](https://github.com/linyue0096/_alg/tree/3846b35caeaab2948c68be1647c1b08468d7eb6e/Ch7)|
 | 8 | 優化算法 | 是 | | | [Ch8](https://github.com/linyue0096/_alg/tree/3846b35caeaab2948c68be1647c1b08468d7eb6e/Ch8)|
-| 9 | 搜尋算法 | 是 | | | [Ch9](https://github.com/linyue0096/_alg/tree/3846b35caeaab2948c68be1647c1b08468d7eb6e/Ch9)|
+| 9 | 搜尋算法 | 是 | | | [Ch9](https://github.com/linyue0096/_alg/tree/661d8c0e49f4e02ea16eb24f828d6371b153888c/Ch9)|
